@@ -1,11 +1,11 @@
 <p align="center">
-  <img src="client/public/logo.svg" alt="IndoTech Logo" width="80" />
+  <img src="client/public/logo.svg" alt="Logo" width="80" />
 </p>
 
-<h1 align="center">INDOTECH Enterprise Project Management System</h1>
+<h1 align="center">Enterprise Project Management System</h1>
 
 <p align="center">
-  <strong>One place for Indo Tech Transformers to plan projects, follow milestones on a Gantt chart, and keep budgets and daily progress reports under control, with access set by role.</strong>
+  <strong>One place for a power transformer manufacturer to plan projects, follow milestones on a Gantt chart, and keep budgets and daily progress reports under control, with access set by role.</strong>
 </p>
 
 <p align="center">
@@ -48,7 +48,7 @@ You need a Supabase project with the scripts in `database/` run in its SQL edito
 
 ## 📋 Overview
 
-The **INDOTECH Enterprise Project Management System (EPMS)** is a full-stack web application designed for **Indo Tech Transformers Limited (ITTL)** to manage the complete lifecycle of enterprise projects — from initial planning and milestone tracking through task execution, budgeting, and daily progress reporting.
+The **Enterprise Project Management System (EPMS)** is a full-stack web application designed for **a power transformer manufacturer** to manage the complete lifecycle of enterprise projects — from initial planning and milestone tracking through task execution, budgeting, and daily progress reporting.
 
 Built with **React 19 + Vite** on the frontend and **Supabase** (PostgreSQL + Auth + RLS) on the backend, it provides role-based access control and real-time synchronization for seamless team collaboration.
 
@@ -173,11 +173,11 @@ The application requires the following core Supabase tables:
 
 ## 📄 License
 
-This project is proprietary software developed for **Indo Tech Transformers Limited (ITTL)**.  
+This project is proprietary software developed for **a power transformer manufacturer**.  
 Unauthorized reproduction or distribution is prohibited.
 
 ---
 
 <p align="center">
-  <sub>Built with ❤️ for INDOTECH — Indo Tech Transformers Limited</sub>
+  <sub>Built with ❤️ for a power transformer manufacturer</sub>
 </p>
